@@ -1,0 +1,18 @@
+
+Kernal = cublas
+Max Error = 0.000198
+M N K =    128    128   1024, Time =   0.00003174   0.00100856   0.00978246 s, AVG Performance =    30.9849 Gflops
+M N K =    192    192   1024, Time =   0.00003584   0.00016108   0.00127898 s, AVG Performance =   436.5197 Gflops
+M N K =    256    256   1024, Time =   0.00004506   0.00004803   0.00006758 s, AVG Performance =  2602.7785 Gflops
+M N K =    384    384   1024, Time =   0.00005837   0.00006584   0.00008294 s, AVG Performance =  4271.5116 Gflops
+M N K =    512    512   1024, Time =   0.00009114   0.00009318   0.00010854 s, AVG Performance =  5365.7279 Gflops
+M N K =    768    768   1024, Time =   0.00015258   0.00015852   0.00020275 s, AVG Performance =  7097.1111 Gflops
+M N K =   1024   1024   1024, Time =   0.00025702   0.00025999   0.00027546 s, AVG Performance =  7692.4972 Gflops
+M N K =   1536   1536   1024, Time =   0.00040960   0.00042199   0.00051917 s, AVG Performance = 10663.7497 Gflops
+M N K =   2048   2048   1024, Time =   0.00079770   0.00079985   0.00081408 s, AVG Performance = 10001.9204 Gflops
+M N K =   3072   3072   1024, Time =   0.00166912   0.00167209   0.00168550 s, AVG Performance = 10764.9737 Gflops
+M N K =   4096   4096   1024, Time =   0.00311501   0.00312105   0.00313446 s, AVG Performance = 10252.9613 Gflops
+M N K =   6144   6144   1024, Time =   0.00624947   0.00625469   0.00625766 s, AVG Performance = 11511.3536 Gflops
+M N K =   8192   8192   1024, Time =   0.01122714   0.01123942   0.01125683 s, AVG Performance = 11388.4840 Gflops
+M N K =  12288  12288   1024, Time =   0.02481869   0.02482985   0.02486784 s, AVG Performance = 11598.9428 Gflops
+M N K =  16384  16384   1024, Time =   0.04405248   0.04406508   0.04409549 s, AVG Performance = 11619.1790 Gflops

@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <float.h>
-#include <cublas_v2.h>
+#include "cublas_v2.h"
 #include <cuda_runtime.h>
 
 #define OFFSET(row, col, ld) ((row) * (ld) + (col))
@@ -28,7 +28,7 @@ void cpuSgemm(
 
 int main(void) {
     printf("\nKernal = cublas\n");
-    const int outer_repeat = 10, inner_repeat = 1;
+    const int outer_repeat = 2, inner_repeat = 1;
     {
         const int M = 512, N = 512, K = 512;
         float max_error = testCublasError(M, N, K);
@@ -37,7 +37,7 @@ int main(void) {
 
     const int M_list[15] = {128, 192, 256, 384, 512, 768, 1024, 1536, 2048, 3072, 4096, 6144, 8192, 12288, 16384};
     const int N_list[15] = {128, 192, 256, 384, 512, 768, 1024, 1536, 2048, 3072, 4096, 6144, 8192, 12288, 16384};
-    const int K_list[15] = {1024, 1024, 1024, 1024, 1024, 1024, 1024, 1024, 1024, 1024, 1024, 1024, 1024, 1024, 1024};
+    const int K_list[15] = {1024, 1024, 1024, 1024, 1024, 1024, 1024, 1024, 2048, 1024, 1024, 1024, 1024, 1024, 1024};
     
     const int TESTNUM = 15;
     for (int i = 0; i < TESTNUM; i++) {
@@ -92,7 +92,7 @@ float testCublasError(const int M, const int N, const int K) {
     cublasHandle_t cublas_handle;
     cublasCreate(&cublas_handle);
     float cublas_alpha = 1.0;
-    float cublas_beta = 0;
+    float cublas_beta = 0.5;
     // cublasSgemm(cublas_handle, CUBLAS_OP_T, CUBLAS_OP_T, M, N, K, &cublas_alpha, d_a, K, d_b, N, &cublas_beta, d_c, M);
     cublasSgemm(cublas_handle, CUBLAS_OP_N, CUBLAS_OP_N, N, M, K, &cublas_alpha, d_b, N, d_a, K, &cublas_beta, d_c, N);
 

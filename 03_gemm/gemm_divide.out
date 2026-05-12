@@ -1,0 +1,11 @@
+Max Error rate= 0.000000
+Max Error rate= 0.000000
+M N K =   1024   1024   1024, Time =   0.29619199(min)   0.30015999(avg)   0.30412799(max) ms, AVG Performance =  6663.1132 Gflops
+M N K =   1536   1536   1024, Time =   0.46694401(min)   0.46694401(avg)   0.46694401(max) ms, AVG Performance =  9637.1297 Gflops
+M N K =   2048   2048   1024, Time =   0.89907199(min)   0.89907199(avg)   0.89907199(max) ms, AVG Performance =  8898.0639 Gflops
+M N K =   3072   3072   1024, Time =   1.78175998(min)   1.78227198(avg)   1.78278399(max) ms, AVG Performance = 10099.4686 Gflops
+M N K =   4096   4096   1024, Time =   3.28499198(min)   3.28755200(avg)   3.29011202(max) ms, AVG Performance =  9733.6863 Gflops
+M N K =   6144   6144   1024, Time =   6.93657589(min)   6.93913603(avg)   6.94169617(max) ms, AVG Performance = 10375.9315 Gflops
+M N K =   8192   8192   1024, Time =  12.39244843(min)  12.40371227(avg)  12.41497612(max) ms, AVG Performance = 10319.4912 Gflops
+M N K =  12288  12288   1024, Time =  27.79238319(min)  27.80569553(avg)  27.81900787(max) ms, AVG Performance = 10357.5902 Gflops
+M N K =  16384  16384   1024, Time =  49.23494339(min)  49.25849533(avg)  49.28204727(max) ms, AVG Performance = 10394.1462 Gflops

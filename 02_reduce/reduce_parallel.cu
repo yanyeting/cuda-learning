@@ -3,14 +3,14 @@
 #include <cooperative_groups.h>
 using namespace cooperative_groups;
 
-#ifdef USE_DP
-    typedef double real;
-#else
-    typedef float real;
-#endif
-
+// #ifdef USE_DP
+//     typedef double real;
+// #else
+//     typedef float real;
+// #endif
+typedef int real;
 const int NUM_REPEATS = 100;
-const int N = 100000000;
+const int N = 1 << 25;
 const int M = sizeof(real) * N;
 const int BLOCK_SIZE = 128;
 const int GRID_SIZE = 10240;
@@ -22,7 +22,7 @@ int main(void)
     real *h_x = (real *) malloc(M);
     for (int n = 0; n < N; ++n)
     {
-        h_x[n] = 1.23;
+        h_x[n] = 2;
     }
     real *d_x;
     CHECK(cudaMalloc(&d_x, M));
@@ -115,7 +115,7 @@ void timing(const real *d_x)
         CHECK(cudaEventDestroy(stop));
     }
 
-    printf("sum = %f.\n", sum);
+    printf("sum = %d.\n", sum);
 }
 
 
